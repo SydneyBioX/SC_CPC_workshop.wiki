@@ -2,6 +2,12 @@
 
 You need to contact either Kevin or Jean for access to Google Cloud. You should get a Gmail account before you do so.
 
+# Workshop flowchart
+
+This flowchart gives an overview of the whole pipeline that Kevin has designed as of October 2019. 
+
+![](https://kevinwang09.github.io/img/CPC_workshop.png)
+
 # Understanding the Google Cloud build
 
 At the time of writing, every push to the `master` branch of this GitHub repo will trigger building of a Docker image in Google Cloud. Inside the `Dockerfile`, you should see that the entire build consists of three executions:
